@@ -1,0 +1,15 @@
+{
+  "name": "expo-family-controls",
+  "version": "1.0.0",
+  "description": "Sanitized Expo module example for iOS Family Controls integration",
+  "main": "src/index.ts",
+  "scripts": {},
+  "keywords": [
+    "expo",
+    "family-controls",
+    "screen-time",
+    "ios"
+  ],
+  "author": "Sanitized Example",
+  "license": "MIT"
+}
